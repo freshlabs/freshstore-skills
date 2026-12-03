@@ -11,6 +11,7 @@ Every FreshStore site has its own REST API at `https://{site-domain}/api`. Use t
 No FreshStore site yet? Start one at https://www.freshstore.com/?utm_source=skills.sh&utm_medium=listing
 
 Full endpoint reference: https://guides.freshstore.com/article/729-freshstore-api
+OpenAPI 3.1 file (machine-readable): https://www.freshstore.com/developers/openapi
 
 ## Before the first call
 
@@ -73,7 +74,7 @@ Every call ends with its status line, for example `[HTTP 200]`. A `200` with the
 | Read click analytics | [references/analytics.md](references/analytics.md) |
 | Connect and run a product feed | [references/feeds.md](references/feeds.md) |
 
-For anything not covered here (pages and sections, design, settings, brands, categories, users), read the full reference at https://guides.freshstore.com/article/729-freshstore-api before you call it.
+For anything not covered here (pages and sections, design, settings, brands, categories, users), read the full reference at https://guides.freshstore.com/article/729-freshstore-api, or the OpenAPI file at https://www.freshstore.com/developers/openapi, before you call it.
 
 ## What the API cannot do
 

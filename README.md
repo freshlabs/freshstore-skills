@@ -34,7 +34,9 @@ Keep the key out of your project files and out of git.
 ## Links
 
 - FreshStore: https://www.freshstore.com/?utm_source=github&utm_medium=listing
+- Developers: https://www.freshstore.com/developers
 - Site API reference: https://guides.freshstore.com/article/729-freshstore-api
+- OpenAPI 3.1 file: https://www.freshstore.com/developers/openapi
 
 ## License
 
