@@ -27,13 +27,14 @@ fsapi() {
   curl -sS -X "$method" "$FRESHSTORE_SITE_URL/api$route" \
     -H "Authorization: Bearer $FRESHSTORE_API_KEY" \
     -H "User-Agent: FreshStoreAgentSkill/1.0" \
-    -H "Content-Type: application/json" "$@"
+    -H "Content-Type: application/json" \
+    -w '\n[HTTP %{http_code}]\n' "$@"
 }
 
 fsapi GET /store/info
 ```
 
-A `200` with the site name means you are connected. A `403 {"error":"Forbidden"}` means the key is wrong, expired or for another site. An HTML 403 page means the request was blocked before it reached the site: check the User-Agent header.
+Every call ends with its status line, for example `[HTTP 200]`. A `200` with the site name means you are connected. A `403 {"error":"Forbidden"}` means the key is wrong, expired or for another site. An HTML 403 page means the request was blocked before it reached the site: check the User-Agent header.
 
 ## Request rules
 

@@ -38,7 +38,7 @@ fsapi POST /articles -d '{
 }'
 ```
 
-A scheduled article is not a draft: it publishes itself on the date. With `generate_ai_content: true` the body is written at once (chips spent now), then it waits for its date. To hold it unpublished with no date, leave out `published_at` and send `"enabled": false`.
+A scheduled article publishes itself on its date. With `generate_ai_content: true` the body is written at once (chips spent now), then it waits for its date. To hold it unpublished with no date, leave out `published_at` and send `"enabled": false`.
 
 Confirm the date and time zone with the user. To move it, `PATCH /articles/{id}` with a new `published_at`.
 
