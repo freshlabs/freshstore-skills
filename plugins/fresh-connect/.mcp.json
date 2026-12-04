@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fresh-connect": {
+      "type": "http",
+      "url": "https://my.freshstore.com/mcp"
+    }
+  }
+}

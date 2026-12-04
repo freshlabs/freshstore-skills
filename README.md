@@ -8,6 +8,15 @@ Agent skills for [FreshStore](https://www.freshstore.com/?utm_source=github&utm_
 |---|---|
 | [freshstore-site-api](skills/freshstore-site-api/SKILL.md) | Products and offers, articles (write and schedule), redirects and catalog retire, click analytics, product feeds. Read before write, dry runs first, confirmation before bulk or destructive changes. |
 
+## Fresh Connect (MCP server)
+
+[Fresh Connect](plugins/fresh-connect/README.md) links your FreshStore account to your AI assistant. It is a hosted MCP server at `https://my.freshstore.com/mcp` with OAuth sign-in, so there is no key to paste. This repo carries config-only packages for it:
+
+- `gemini-extension.json` at the root, for the Gemini CLI: `gemini extensions install https://github.com/freshlabs/freshstore-skills`
+- `plugins/fresh-connect/`, an Agent Plugin (plugin.json and mcp.json) for Hermes, Kiro and Cursor
+
+Guide: https://guides.freshstore.com/article/826-connect-your-ai-app-with-fresh-connect
+
 ## Install
 
 With the open skills CLI:

@@ -1,0 +1,12 @@
+{
+  "name": "freshstore",
+  "version": "1.0.0",
+  "mcpServers": {
+    "fresh-connect": {
+      "httpUrl": "https://my.freshstore.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

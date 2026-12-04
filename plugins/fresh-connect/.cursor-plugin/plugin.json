@@ -1,0 +1,21 @@
+{
+  "name": "fresh-connect",
+  "displayName": "Fresh Connect by FreshStore",
+  "version": "1.0.0",
+  "description": "Read and edit the affiliate sites on your FreshStore account: products, articles, pages, categories and site stats.",
+  "author": {
+    "name": "FreshStore"
+  },
+  "homepage": "https://www.freshstore.com/features/connect-your-ai",
+  "repository": "https://github.com/freshlabs/freshstore-skills",
+  "license": "MIT-0",
+  "keywords": [
+    "freshstore",
+    "affiliate",
+    "sites",
+    "content",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "logo": "logo.png"
+}
