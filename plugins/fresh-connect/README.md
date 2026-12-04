@@ -20,6 +20,8 @@ Fresh Connect cannot delete anything, and it never touches billing, plans or pay
 - Server address: `https://my.freshstore.com/mcp` (streamable HTTP)
 - Sign-in: OAuth 2.1 with your FreshStore account. Your app registers itself; there is no key to paste.
 - Guide: https://guides.freshstore.com/article/826-connect-your-ai-app-with-fresh-connect
+- Kiro: [Add to Kiro](https://kiro.dev/launch/mcp/add?name=fresh-connect&config=%7B%22url%22%3A%20%22https%3A//my.freshstore.com/mcp%22%2C%20%22disabled%22%3A%20false%2C%20%22autoApprove%22%3A%20%5B%5D%7D)
+- Gemini CLI: `gemini extensions install https://github.com/freshlabs/freshstore-skills`
 
 ## What this package does
 
@@ -27,4 +29,7 @@ This package holds configuration only. It runs no local code. Every tool call go
 
 Write tools (edit, publish or unpublish, set categories, new article drafts, add products) change your live sites. The package marks the server untrusted, so Hermes asks before a write runs.
 
-Support: team@freshstore.com
+## Privacy and support
+
+- Privacy policy: https://www.freshstore.com/privacy-policy#fresh-connect
+- Support: team@freshstore.com
