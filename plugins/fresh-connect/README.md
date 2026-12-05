@@ -22,6 +22,7 @@ Fresh Connect cannot delete anything, and it never touches billing, plans or pay
 - Guide: https://guides.freshstore.com/article/826-connect-your-ai-app-with-fresh-connect
 - Kiro: [Add to Kiro](https://kiro.dev/launch/mcp/add?name=fresh-connect&config=%7B%22url%22%3A%20%22https%3A//my.freshstore.com/mcp%22%2C%20%22disabled%22%3A%20false%2C%20%22autoApprove%22%3A%20%5B%5D%7D)
 - Gemini CLI: `gemini extensions install https://github.com/freshlabs/freshstore-skills`
+- Hermes (from the next Hermes stable release): `hermes plugins install fresh-connect`, then `hermes mcp login fresh-connect`
 
 ## What this package does
 

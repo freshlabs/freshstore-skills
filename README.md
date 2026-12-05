@@ -15,6 +15,13 @@ Agent skills for [FreshStore](https://www.freshstore.com/?utm_source=github&utm_
 - `gemini-extension.json` at the root, for the Gemini CLI: `gemini extensions install https://github.com/freshlabs/freshstore-skills`
 - `plugins/fresh-connect/`, an Agent Plugin (plugin.json and mcp.json) for Hermes, Kiro and Cursor
 
+Hermes, from the next Hermes stable release:
+
+```bash
+hermes plugins install fresh-connect
+hermes mcp login fresh-connect
+```
+
 Guide: https://guides.freshstore.com/article/826-connect-your-ai-app-with-fresh-connect
 
 ## Install
