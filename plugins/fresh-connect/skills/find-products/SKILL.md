@@ -20,7 +20,7 @@ The member wants more products on a site, products for a category, or asks what 
 
 ## Before any change
 
-Tell the member what you plan to change and ask first. Tools that change a site answer with a preview and a confirm token when the change is a big one; repeat the same call with the token only after the member says yes. Every change returns a change id that `undo_change` can reverse.
+Tell the member what you plan to change and ask first. Tools that change a site answer with a preview and a confirm token when the change is a big one; repeat the same call with the token only after the member says yes. Most changes return a change id that `undo_change` can reverse. A new site and a new support ticket cannot be undone, so say so before you make one.
 
 ## Never
 
