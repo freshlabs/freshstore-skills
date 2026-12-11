@@ -94,7 +94,7 @@ Show the counts. After a clear yes:
 fsapi POST /store/clean -d '{"operations": ["expired_offers", "offerless_products"]}'
 ```
 
-`operations` is any of `expired_offers`, `out_of_stock_offers`, `offerless_products`, `empty_brands`, `empty_categories` (default: all except `out_of_stock_offers`). **Clean deletes.** It needs a Full Access key, or the broad Write box with no per-resource boxes.
+`operations` is any of `expired_offers`, `out_of_stock_offers`, `offerless_products`, `empty_brands`, `empty_categories` (default: all except `out_of_stock_offers`). **Clean deletes, and a Site API key cannot bring the records back.** It needs a Full Access key, or the broad Write box with no per-resource boxes.
 
 ## Images
 
