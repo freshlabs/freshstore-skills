@@ -19,7 +19,7 @@ Each redirect has a `status`:
 | `waiting` | The old page is still live, so the redirect does not fire | Re-create it with `"switch_off_source": true` (switches the old page off; confirm with the user) |
 | `broken` | The new address does not work | Point it at a live page |
 
-Before you pick a new target, check through the API that it exists and is published, for example `fsapi GET "/categories?search=new-home"` or `fsapi GET /products/{id}`.
+The site checks every target for you: the create call answers with the redirect's `status`. If it is `broken`, the new address does not work, so point it at a live page.
 
 ## Create one
 
