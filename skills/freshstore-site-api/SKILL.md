@@ -1,7 +1,7 @@
 ---
 name: freshstore-site-api
 description: Safely read and change a FreshStore affiliate site (store, shop) through its Site API, covering products, offers, articles, redirects, click analytics, product feeds and catalog clean-up. Use when the user asks to add or edit products or offers, write, publish or schedule articles, fix redirects, read click analytics, run product feeds, clean out expired offers or retire an old catalog on their FreshStore site.
-metadata: {"version":"1.1.2","repository":"https://github.com/freshlabs/freshstore-skills","openclaw":{"primaryEnv":"FRESHSTORE_API_KEY","homepage":"https://www.freshstore.com/?utm_source=skills.sh&utm_medium=listing","requires":{"env":["FRESHSTORE_API_KEY","FRESHSTORE_SITE_URL"],"anyBins":["curl"]}}}
+metadata: {"version":"1.1.3","repository":"https://github.com/freshlabs/freshstore-skills","openclaw":{"primaryEnv":"FRESHSTORE_API_KEY","homepage":"https://www.freshstore.com/?utm_source=skills.sh&utm_medium=listing","requires":{"env":["FRESHSTORE_API_KEY","FRESHSTORE_SITE_URL"],"anyBins":["curl"]}}}
 ---
 
 # FreshStore Site API
@@ -60,7 +60,7 @@ Every call ends with its status line, for example `[HTTP 200]`. A `200` with the
 2. **Dry run first where the API has one.** Retire Catalogue is a dry run unless you send `"dry_run": false`. Feed Preview writes nothing. Offer Health (`GET /api/tools/offer-health`) counts what Clean would delete. Run these first and show the result.
 3. **Confirm before anything destructive or wide.** Get a clear yes from the user, in this conversation, before you:
    - delete anything (products, articles, offers, redirects, feeds, categories),
-   - run a live Retire Catalogue or `POST /api/store/clean` (Clean deletes, with no restore through the Site API),
+   - run a live Retire Catalogue or `POST /api/store/clean` (Clean deletes),
    - write more than 20 records in one job (a feed run with `max_products` over 20 counts), or any bulk redirect call,
    - start AI work that spends chips on more than one item (article writing, feed content, topic batches),
    - replace a product's categories (Set Product Categories replaces the whole list).
