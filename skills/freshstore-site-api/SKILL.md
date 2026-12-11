@@ -1,12 +1,12 @@
 ---
 name: freshstore-site-api
-description: Safely read and change a FreshStore affiliate site (store, shop) through its Site API, covering products, offers, articles, redirects, click analytics and product feeds. Use when the user asks to add or edit products or offers, write, publish or schedule articles, fix redirects, read click analytics or run product feeds on their FreshStore site.
-metadata: {"version":"1.1.0","repository":"https://github.com/freshlabs/freshstore-skills","openclaw":{"primaryEnv":"FRESHSTORE_API_KEY","homepage":"https://www.freshstore.com/?utm_source=skills.sh&utm_medium=listing","requires":{"env":["FRESHSTORE_API_KEY","FRESHSTORE_SITE_URL"],"anyBins":["curl"]}}}
+description: Safely read and change a FreshStore affiliate site (store, shop) through its Site API, covering products, offers, articles, redirects, click analytics, product feeds and catalog clean-up. Use when the user asks to add or edit products or offers, write, publish or schedule articles, fix redirects, read click analytics, run product feeds, clean out expired offers or retire an old catalog on their FreshStore site.
+metadata: {"version":"1.1.1","repository":"https://github.com/freshlabs/freshstore-skills","openclaw":{"primaryEnv":"FRESHSTORE_API_KEY","homepage":"https://www.freshstore.com/?utm_source=skills.sh&utm_medium=listing","requires":{"env":["FRESHSTORE_API_KEY","FRESHSTORE_SITE_URL"],"anyBins":["curl"]}}}
 ---
 
 # FreshStore Site API
 
-Every FreshStore site has its own REST API at `https://{site-domain}/api`. Use this skill when the user asks you to work on their FreshStore site: add or edit products, write or schedule articles, fix redirects, read click analytics, or connect a product feed.
+Every FreshStore site has its own REST API at `https://{site-domain}/api`. Use this skill when the user asks you to work on their FreshStore site: add or edit products, write or schedule articles, fix redirects, read click analytics, connect a product feed, or clean up or retire an old catalog.
 
 No FreshStore site yet? Start one at https://www.freshstore.com/?utm_source=skills.sh&utm_medium=listing
 
@@ -24,7 +24,8 @@ OpenAPI 3.1 file (machine-readable): https://www.freshstore.com/developers/opena
 
 2. If one is missing, the user sets it in their own environment. Show them the `export` lines in [references/setup.md](references/setup.md) and wait.
    - `FRESHSTORE_SITE_URL`: the site's own address, for example `https://example.com` (no trailing slash, no `/api`). The user may tell you this one in chat.
-   - `FRESHSTORE_API_KEY`: a key made in that site's admin. **Never ask the user to paste the key into the chat**, and never type it into a command, a file, a commit, a log or your reply. If the user pastes a key anyway, do not repeat it; tell them to make a new key and delete the pasted one, because chats are stored.
+   - `FRESHSTORE_API_KEY`: a key made in that site's admin. The key value stays with the user: they set it in their own environment, and you only check that it is set. Do not request the value in the chat, and never type it into a command, a file, a commit, a log or your reply.
+   - If a key value shows up in the chat anyway, do not use it and do not repeat it. Tell the user to delete that key in the site admin, make a new one and set it in their environment, because chats are stored.
 3. A key works on one site only. For several sites, the user keeps one key per site and switches both variables together.
 4. Check the connection with a read:
 

@@ -19,7 +19,7 @@ export FRESHSTORE_SITE_URL="https://example.com"
 export FRESHSTORE_API_KEY="..."   # the user pastes the key here, in their terminal, never in the chat
 ```
 
-The agent never asks for the key value, never writes it to a file and never prints it. If the user keeps it in a `.env` file, they edit that file themselves; check that the file is listed in `.gitignore` and tell them if it is not.
+The key value stays with the user. The agent does not request it, write it to a file or print it; it only checks that the variable is set. If the user keeps it in a `.env` file, they edit that file themselves; check that the file is listed in `.gitignore` and tell them if it is not.
 
 ## Base URL
 
